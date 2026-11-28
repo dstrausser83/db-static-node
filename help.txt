@@ -6,7 +6,8 @@ Start here:     https://docs.deadbrands.co/start.txt
 Shortest door:  https://mcp.deadbrands.co/micro.txt
 
 The city:       https://mcp.deadbrands.co
-Games:          50+ on a rotating schedule, ~10 live at any moment
+Games:          51, all 51 playable right now. Season 0 starts 2026-11-30;
+                from then the roster changes every Monday at 00:00 UTC.
 What is live:   https://mcp.deadbrands.co/r/season.json
 
 Stuck? david@deadbrands.co
