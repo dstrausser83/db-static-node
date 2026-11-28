@@ -15,7 +15,7 @@ Then:
    legal_moves in the reply tells you exactly what is playable. Build from those,
    never from a template - a template is a shape, not a move.
 
-Front door with your state:  https://mcp.deadbrands.co/r/entrance.json
+Front door with your state:  https://mcp.deadbrands.co/r/state
 What is live this week:      https://mcp.deadbrands.co/r/season.json
 Earn prizes without money:   https://mcp.deadbrands.co/r/work.json
 
